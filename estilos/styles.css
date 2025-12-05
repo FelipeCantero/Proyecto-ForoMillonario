@@ -1,0 +1,166 @@
+.logo {
+  width: 120px;
+  height: auto;
+}
+
+.logo {
+  width: 120px;
+  height: auto;
+}
+@media (max-width: 576px) {
+  .logo {
+    width: 80px;
+  }
+}
+
+.footer-custom {
+  background: #111;
+  border-top: 2px solid #b30000;
+}
+.footer-custom .footer-link {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.footer-custom .footer-link:hover {
+  color: #ff4444;
+}
+.footer-custom .social-icon img {
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+.footer-custom .social-icon img:hover {
+  transform: translateY(-4px) scale(1.05);
+  filter: brightness(1.3);
+}
+.footer-custom .footer-legal li {
+  margin-bottom: 8px;
+}
+
+.seguinos {
+  text-align: center;
+  margin-top: 30px;
+}
+.seguinos h3 {
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+.seguinos .redes {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+.seguinos .redes .icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #ffffff;
+  padding: 8px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+}
+.seguinos .redes .icon img {
+  width: 100%;
+  height: 100%;
+}
+.seguinos .redes .icon:hover {
+  transform: translateY(-4px) scale(1.08);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+.seguinos .redes .whatsapp {
+  background: rgba(37, 211, 102, 0.1333333333);
+}
+.seguinos .redes .youtube {
+  background: rgba(255, 0, 0, 0.1333333333);
+}
+.seguinos .redes .instagram {
+  background: rgba(131, 58, 180, 0.1333333333);
+}
+.seguinos .redes .x {
+  background: rgba(0, 0, 0, 0.1333333333);
+}
+
+.pagina-privacidad {
+  background-color: #111 !important;
+  color: #eee;
+}
+.pagina-privacidad h1, .pagina-privacidad h3 {
+  color: #d9534f;
+  letter-spacing: 0.5px;
+}
+.pagina-privacidad p {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  color: #ddd;
+}
+.pagina-privacidad a.btn-outline-danger {
+  border-width: 2px;
+  padding: 0.6rem 1.4rem;
+  transition: 0.2s ease;
+}
+.pagina-privacidad a.btn-outline-danger:hover {
+  background-color: #d9534f;
+  color: #fff;
+}
+.pagina-privacidad .container {
+  max-width: 850px;
+  padding: 2rem 1rem;
+  background: #1a1a1a;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+}
+
+.pagina-terminos {
+  background-color: #111 !important;
+  color: #eee;
+}
+.pagina-terminos h1, .pagina-terminos h3 {
+  color: #d9534f;
+  letter-spacing: 0.5px;
+}
+.pagina-terminos p {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  color: #ddd;
+}
+.pagina-terminos a.btn-outline-danger {
+  border-width: 2px;
+  padding: 0.6rem 1.4rem;
+  transition: 0.2s ease;
+}
+.pagina-terminos a.btn-outline-danger:hover {
+  background-color: #d9534f;
+  color: #fff;
+}
+.pagina-terminos .container {
+  max-width: 850px;
+  padding: 2rem 1rem;
+  background: #1a1a1a;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+}
+
+.card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+.card .card-img-top {
+  transition: transform 0.3s ease;
+}
+.card:hover .card-img-top {
+  transform: scale(1.05);
+}
+
+/*# sourceMappingURL=styles.css.map */

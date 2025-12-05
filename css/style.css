@@ -1,0 +1,469 @@
+@charset "UTF-8";
+.logo {
+  width: 120px;
+  height: auto;
+}
+
+.logo {
+  width: 120px;
+  height: auto;
+}
+@media (max-width: 576px) {
+  .logo {
+    width: 80px;
+  }
+}
+
+.footer-custom {
+  background: #111;
+  border-top: 2px solid #b30000;
+}
+.footer-custom .footer-link {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.footer-custom .footer-link:hover {
+  color: #ff4444;
+}
+.footer-custom .social-icon img {
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+.footer-custom .social-icon img:hover {
+  transform: translateY(-4px) scale(1.05);
+  filter: brightness(1.3);
+}
+.footer-custom .footer-legal li {
+  margin-bottom: 8px;
+}
+
+.seguinos {
+  text-align: center;
+  margin-top: 30px;
+}
+.seguinos h3 {
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+.seguinos .redes {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+.seguinos .redes .icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #ffffff;
+  padding: 8px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+}
+.seguinos .redes .icon img {
+  width: 100%;
+  height: 100%;
+}
+.seguinos .redes .icon:hover {
+  transform: translateY(-4px) scale(1.08);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+.seguinos .redes .whatsapp {
+  background: rgba(37, 211, 102, 0.1333333333);
+}
+.seguinos .redes .youtube {
+  background: rgba(255, 0, 0, 0.1333333333);
+}
+.seguinos .redes .instagram {
+  background: rgba(131, 58, 180, 0.1333333333);
+}
+.seguinos .redes .x {
+  background: rgba(0, 0, 0, 0.1333333333);
+}
+
+.plantel-table {
+  background: #ffffff;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid #e0e0e0;
+}
+.plantel-table .table-header {
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+}
+.plantel-table .table-category {
+  background: #d1d1d1;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+.plantel-table .table-row {
+  display: grid;
+  grid-template-columns: 60px 1fr 60px;
+  padding: 10px 15px;
+  align-items: center;
+  font-size: 0.95rem;
+}
+.plantel-table .table-row:nth-child(even) {
+  background: #f7f7f7;
+}
+.plantel-table .table-row img {
+  width: 26px;
+  height: auto;
+}
+.plantel-table .table-row .numero {
+  font-weight: bold;
+  color: #555;
+}
+.plantel-table .table-row .nombre {
+  font-weight: 500;
+}
+.plantel-table .table-row .pais {
+  text-align: center;
+}
+
+.btn-danger {
+  background-color: #d50000;
+  border: none;
+}
+.btn-danger:hover {
+  background-color: #a20000;
+}
+
+.card {
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+.card img {
+  height: 200px;
+  width: 100%;
+  object-fit: cover;
+}
+.card .card-body .card-title {
+  color: #d50000;
+  font-weight: bold;
+  margin-bottom: 0.75rem;
+}
+.card .card-body .card-text {
+  color: #333;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+.card .card-body .text-secondary {
+  color: #6c757d !important;
+}
+.card .card-body .btn-danger {
+  background-color: #d50000;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.9rem;
+}
+.card .card-body .btn-danger:hover {
+  background-color: #a20000;
+}
+
+body {
+  background-color: #fefefe;
+}
+
+h2 {
+  color: #d50000;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* ==========================
+ESTILOS PARA RESULTADOS
+=========================== */
+/* ---- Encabezados generales ---- */
+.resultados-title {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.resultados-title h2 {
+  font-weight: 700;
+  font-size: 2.2rem;
+  color: #b30000;
+}
+.resultados-title p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* ---- Tarjetas principales ---- */
+.card {
+  border: none;
+  border-radius: 12px;
+  transition: 0.25s ease;
+  background-color: #ffffff;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.15);
+}
+.card h3 {
+  color: #b30000;
+  font-weight: 700;
+}
+
+/* ---- Tablas ---- */
+.table {
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+}
+.table th {
+  background-color: #c40000 !important;
+  color: white !important;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+.table td,
+.table th {
+  padding: 0.8rem;
+}
+.table tbody tr {
+  transition: 0.2s ease;
+}
+.table tbody tr:hover {
+  background-color: #f3e5e5;
+}
+.table {
+  /* Resultado en negrita con relieve */
+}
+.table strong {
+  color: #b30000;
+  font-weight: 800;
+}
+
+/* ---- Tabla de posiciones (borde rojo más marcado) ---- */
+.table-bordered {
+  border: 1px solid rgba(180, 0, 0, 0.4);
+}
+.table-bordered td,
+.table-bordered th {
+  border-color: rgba(180, 0, 0, 0.35);
+}
+
+/* ---- Goleadores ---- */
+.list-group-item {
+  border: none;
+  padding: 0.9rem 1rem;
+  font-size: 1.05rem;
+  border-bottom: 1px solid #eee;
+}
+.list-group-item strong {
+  color: #b30000;
+}
+.list-group-item:last-child {
+  border-bottom: none;
+}
+.list-group-item:hover {
+  background-color: #fff5f5;
+}
+
+/* ---- Logo y header ---- */
+.logo {
+  width: 90px;
+}
+
+header {
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* ---- Footer ---- */
+footer {
+  background-color: #111 !important;
+  border-top: 3px solid #b30000;
+}
+footer p {
+  opacity: 0.8;
+}
+
+/* ---- Responsivo ---- */
+@media (max-width: 768px) {
+  .table {
+    font-size: 0.9rem;
+  }
+  .card {
+    padding: 1.2rem;
+  }
+  h3 {
+    text-align: center;
+  }
+}
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #fafafa;
+  color: #111;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 700;
+}
+
+header .logo {
+  width: 85px;
+  height: auto;
+}
+header h1 {
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+header nav {
+  border-top: 2px solid rgba(255, 255, 255, 0.3);
+}
+header nav .nav-link {
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+header nav .nav-link:hover {
+  color: #eee !important;
+  transform: scale(1.05);
+}
+header nav .nav-link.active {
+  border-bottom: 2px solid #fff;
+}
+
+.fade-in {
+  animation: fade 0.8s ease forwards;
+  opacity: 0;
+}
+
+@keyframes fade {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+}
+.card-fm {
+  background: #fff;
+  border-left: 6px solid #c40000;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  transition: 0.3s ease;
+}
+.card-fm:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.2);
+}
+
+.value-box {
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  border-top: 4px solid #c40000;
+  transition: 0.3s;
+}
+.value-box h4 {
+  color: #c40000;
+  margin-bottom: 10px;
+}
+.value-box:hover {
+  transform: translateY(-5px);
+  border-color: #9b0000;
+}
+
+footer {
+  background: #111;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.pagina-privacidad {
+  background-color: #111 !important;
+  color: #eee;
+}
+.pagina-privacidad h1, .pagina-privacidad h3 {
+  color: #d9534f;
+  letter-spacing: 0.5px;
+}
+.pagina-privacidad p {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  color: #ddd;
+}
+.pagina-privacidad a.btn-outline-danger {
+  border-width: 2px;
+  padding: 0.6rem 1.4rem;
+  transition: 0.2s ease;
+}
+.pagina-privacidad a.btn-outline-danger:hover {
+  background-color: #d9534f;
+  color: #fff;
+}
+.pagina-privacidad .container {
+  max-width: 850px;
+  padding: 2rem 1rem;
+  background: #1a1a1a;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+}
+
+.pagina-terminos {
+  background-color: #111 !important;
+  color: #eee;
+}
+.pagina-terminos h1, .pagina-terminos h3 {
+  color: #d9534f;
+  letter-spacing: 0.5px;
+}
+.pagina-terminos p {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  color: #ddd;
+}
+.pagina-terminos a.btn-outline-danger {
+  border-width: 2px;
+  padding: 0.6rem 1.4rem;
+  transition: 0.2s ease;
+}
+.pagina-terminos a.btn-outline-danger:hover {
+  background-color: #d9534f;
+  color: #fff;
+}
+.pagina-terminos .container {
+  max-width: 850px;
+  padding: 2rem 1rem;
+  background: #1a1a1a;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+}
+
+.card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+.card .card-img-top {
+  transition: transform 0.3s ease;
+}
+.card:hover .card-img-top {
+  transform: scale(1.05);
+}
+
+/*# sourceMappingURL=style.css.map */

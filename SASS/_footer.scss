@@ -1,0 +1,31 @@
+.footer-custom {
+    background: #111;
+    border-top: 2px solid #b30000;
+
+    .footer-link {
+        color: #ccc;
+        text-decoration: none;
+        transition: color 0.3s ease;
+
+        &:hover {
+            color: #ff4444;
+        }
+    }
+
+    .social-icon img {
+        width: 40px;
+        height: 40px;
+        border-radius: 6px;
+        transition: transform 0.3s ease, filter 0.3s ease;
+
+        &:hover {
+            transform: translateY(-4px) scale(1.05);
+            filter: brightness(1.3);
+        }
+    }
+
+    .footer-legal li {
+        margin-bottom: 8px;
+    }
+}
+

@@ -1,0 +1,51 @@
+
+//   PLANTEL – ESTILOS
+
+
+.plantel-table {
+    background: #ffffff;
+    border-radius: 4px;
+    overflow: hidden;
+    border: 1px solid #e0e0e0;
+
+    .table-header {
+        font-size: 1.1rem;
+        letter-spacing: 0.5px;
+    }
+
+    .table-category {
+        background: #d1d1d1;
+        font-weight: bold;
+        font-size: 0.95rem;
+    }
+
+    .table-row {
+        display: grid;
+        grid-template-columns: 60px 1fr 60px;
+        padding: 10px 15px;
+        align-items: center;
+        font-size: 0.95rem;
+
+        &:nth-child(even) {
+            background: #f7f7f7;
+        }
+
+        img {
+            width: 26px;
+            height: auto;
+        }
+
+        .numero {
+            font-weight: bold;
+            color: #555;
+        }
+
+        .nombre {
+            font-weight: 500;
+        }
+
+        .pais {
+            text-align: center;
+        }
+    }
+}

@@ -1,0 +1,135 @@
+/* ==========================
+ESTILOS PARA RESULTADOS
+=========================== */
+
+/* ---- Encabezados generales ---- */
+.resultados-title {
+    text-align: center;
+    margin-bottom: 2rem;
+
+    h2 {
+        font-weight: 700;
+        font-size: 2.2rem;
+        color: #b30000;
+    }
+
+    p {
+        font-size: 1.1rem;
+        opacity: 0.9;
+    }
+}
+
+/* ---- Tarjetas principales ---- */
+.card {
+    border: none;
+    border-radius: 12px;
+    transition: 0.25s ease;
+    background-color: #ffffff;
+
+    &:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 6px 22px rgba(0, 0, 0, 0.15);
+    }
+
+    h3 {
+        color: #b30000;
+        font-weight: 700;
+    }
+}
+
+/* ---- Tablas ---- */
+.table {
+    border-radius: 10px;
+    overflow: hidden;
+    background: #fff;
+
+    th {
+        background-color: #c40000 !important;
+        color: white !important;
+        font-weight: 700;
+        letter-spacing: 0.4px;
+    }
+
+    td,
+    th {
+        padding: 0.8rem;
+    }
+
+    tbody tr {
+        transition: 0.2s ease;
+
+        &:hover {
+            background-color: #f3e5e5;
+        }
+    }
+
+    /* Resultado en negrita con relieve */
+    strong {
+        color: #b30000;
+        font-weight: 800;
+    }
+}
+
+/* ---- Tabla de posiciones (borde rojo más marcado) ---- */
+.table-bordered {
+    border: 1px solid rgba(180, 0, 0, 0.4);
+
+    td,
+    th {
+        border-color: rgba(180, 0, 0, 0.35);
+    }
+}
+
+/* ---- Goleadores ---- */
+.list-group-item {
+    border: none;
+    padding: 0.9rem 1rem;
+    font-size: 1.05rem;
+    border-bottom: 1px solid #eee;
+
+    strong {
+        color: #b30000;
+    }
+
+    &:last-child {
+        border-bottom: none;
+    }
+
+    &:hover {
+        background-color: #fff5f5;
+    }
+}
+
+/* ---- Logo y header ---- */
+.logo {
+    width: 90px;
+}
+
+header {
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* ---- Footer ---- */
+footer {
+    background-color: #111 !important;
+    border-top: 3px solid #b30000;
+
+    p {
+        opacity: 0.8;
+    }
+}
+
+/* ---- Responsivo ---- */
+@media (max-width: 768px) {
+    .table {
+        font-size: 0.9rem;
+    }
+
+    .card {
+        padding: 1.2rem;
+    }
+
+    h3 {
+        text-align: center;
+    }
+}

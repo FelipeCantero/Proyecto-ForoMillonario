@@ -1,0 +1,124 @@
+
+// Variables
+
+$rojo-river: #c40000;
+$rojo-oscuro: #9b0000;
+$negro: #111;
+$gris: #eee;
+$blanco: #fff;
+$sombra: 0 4px 15px rgba(0, 0, 0, 0.15);
+
+//Estilos
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: #fafafa;
+    color: $negro;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-weight: 700;
+}
+
+
+// Header
+
+header {
+    .logo {
+        width: 85px;
+        height: auto;
+    }
+
+    h1 {
+        letter-spacing: 2px;
+        text-transform: uppercase;
+    }
+
+    nav {
+        border-top: 2px solid rgba(255, 255, 255, .3);
+
+        .nav-link {
+            font-weight: 500;
+            transition: .3s ease;
+
+            &:hover {
+                color: $gris !important;
+                transform: scale(1.05);
+            }
+
+            &.active {
+                border-bottom: 2px solid $blanco;
+            }
+        }
+    }
+}
+
+
+// Animaciones
+
+.fade-in {
+    animation: fade 0.8s ease forwards;
+    opacity: 0;
+}
+
+@keyframes fade {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+}
+
+
+// Card principal
+
+.card-fm {
+    background: $blanco;
+    border-left: 6px solid $rojo-river;
+    border-radius: 10px;
+    box-shadow: $sombra;
+    transition: .3s ease;
+
+    &:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 6px 22px rgba(0, 0, 0, 0.2);
+    }
+}
+
+
+// Valores
+
+.value-box {
+    background: $blanco;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: $sombra;
+    border-top: 4px solid $rojo-river;
+    transition: .3s;
+
+    h4 {
+        color: $rojo-river;
+        margin-bottom: 10px;
+    }
+
+    &:hover {
+        transform: translateY(-5px);
+        border-color: $rojo-oscuro;
+    }
+}
+
+
+// Footer
+
+footer {
+    background: $negro;
+    color: $blanco;
+    letter-spacing: 1px;
+}
